@@ -1,0 +1,5 @@
+IF DB_ID(N'TasksDb') IS NULL
+BEGIN
+    CREATE DATABASE TasksDb;
+END;
+GO
